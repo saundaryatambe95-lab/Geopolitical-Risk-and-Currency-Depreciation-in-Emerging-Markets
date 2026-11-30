@@ -22,4 +22,4 @@ None of these estimates is statistically significant at conventional levels. The
 - [Geopolitical Risk Index](https://www.matteoiacoviello.com/gpr.htm)
 
 ## Status
-Exploratory research project; not peer-reviewed. Analysis developed with AI-assisted coding. Author's report and original analysis files are pending upload.
+Exploratory research project; not peer-reviewed.
